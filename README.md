@@ -30,7 +30,7 @@ If you encounter CORS errors, make sure you've completed Step 1 above.
 
 ## Usage
 
-1. Open `index.html` in your web browser
+1. Open this website in your web browser
 2. Enter a valid LeetCode username in the search field
 3. Click "Search" to fetch and display the user's statistics
 
